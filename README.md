@@ -4,11 +4,13 @@
 <p align="center">
 <img src="https://img.shields.io/badge/versi%C3%B3-8.14.0-C6FF00?style=for-the-badge&labelColor=0b0d07" alt="8.14.0">
 <img src="https://img.shields.io/badge/llic%C3%A8ncia-AGPL--3.0--only-FF2ECC?style=for-the-badge&labelColor=0b0d07" alt="AGPL-3.0-only">
-<img src="https://img.shields.io/badge/offline-0%20CDN-00E5FF?style=for-the-badge&labelColor=0b0d07" alt="offline">
+<img src="https://img.shields.io/badge/offline-0%20CDN*-00E5FF?style=for-the-badge&labelColor=0b0d07" alt="offline">
 <img src="https://img.shields.io/badge/PWA-instal%C2%B7lable-FFE500?style=for-the-badge&labelColor=0b0d07" alt="PWA">
 </p>
 
 <p align="center"><b>🇨🇦 <a href="#català">Català</a></b> · <b>🇬🇧 <a href="#english">English</a></b></p>
+
+<p align="center"><b>▶ <a href="https://subi2.github.io/guaitaPDF/">Obre la pàgina / Open the page: subi2.github.io/guaitaPDF</a></b></p>
 
 ---
 
@@ -62,6 +64,10 @@
 | 🛡 **guaitaPDFscan** | Analitza i desarma un PDF sospitós en una finestra aïllada; l'editor només rep el PDF net |
 | 🖨 **Impressió** | Previsualització amb paper, orientació i escala (com Acrobat) |
 | 🌐 **Idiomes** | Català i anglès |
+
+### Estadístiques de visites
+
+La pàgina de presentació (`index.html`, a `subi2.github.io/guaitaPDF`) carrega l'script de [GoatCounter](https://www.goatcounter.com) per comptar visites i clics (esdeveniments `obre/`, `manual/`, `install/` i `descarrega/`). No usa galetes ni desa la IP. És l'asterisc de la insígnia *0 CDN*: **l'app (`web/` i `weben/`) no porta cap comptador** i funciona totalment sense connexió; en una còpia local, o en un altre domini, la pàgina tampoc no envia res. Estadístiques públiques i detalls a [guaitaMón](https://subi2.github.io/guaitaMon/).
 
 ### Fitxers
 
@@ -140,6 +146,10 @@ La navegació de marcadors va a la pàgina (no a la posició exacta); «Insereix
 | 🛡 **guaitaPDFscan** | Analyse and disarm a suspicious PDF in an isolated window; the editor only receives the clean PDF |
 | 🖨 **Print** | Preview with paper, orientation and scale (Acrobat-style) |
 | 🌐 **Languages** | Catalan and English |
+
+### Visit statistics
+
+The presentation page (`index.html`, at `subi2.github.io/guaitaPDF`) loads the [GoatCounter](https://www.goatcounter.com) script to count visits and clicks (events `obre/`, `manual/`, `install/` and `descarrega/`). It uses no cookies and does not keep the IP. This is the asterisk on the *0 CDN* badge: **the app (`web/` and `weben/`) carries no counter** and works fully offline; in a local copy, or on another domain, the page sends nothing either. Public statistics and details at [guaitaMón](https://subi2.github.io/guaitaMon/).
 
 ### Files
 
